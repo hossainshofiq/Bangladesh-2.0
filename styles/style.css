@@ -204,3 +204,198 @@
   margin: 0px;
   padding: 12px 0px 4px 0px;
 }
+
+.opinion-section {
+  margin-bottom: 80px;
+}
+
+.opinion-section h2, .opinion-section h5{
+  margin: 0px;
+}
+
+.table_box {
+  background-color: #FFFFFF;
+  padding: 32px;
+  border-radius: 8px;
+}
+
+.opinion-section h2 {
+  font-size: 40px;
+  font-weight: 700;
+  padding-bottom: 24px;
+}
+
+.table_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #C6E4D6;
+  padding: 24px;
+  border: 1px solid #E0E0E0;
+}
+
+.news-section {
+  margin-bottom: 80px;
+}
+
+.news-section h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0px;
+  padding-bottom: 24px;
+}
+
+.news-section-p {
+  font-size: 16px;
+  font-weight: 400;
+  margin: 0px;
+}
+
+.news1{
+  margin-top: 32px;
+  padding: 48px 48px;
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  background-color: #FFFFFF;
+  border-radius: 16px;
+}
+.news-time{
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.news1 h5 {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0px 0px 12px 0px;
+}
+
+.news-time h6 {
+  color: rgba(14, 14, 14, 0.5);
+  margin: 0px;
+}
+.news1 p {
+  margin: 0px;
+  color: rgba(14, 14, 14, 0.5);
+}
+.news1 img {
+  max-width: 400px;
+  border-radius: 16px;
+}
+
+.news-section button{
+  margin-top: 32px;
+}
+
+.news1 img, .news1 h6 {
+  padding-bottom: 12px;
+}
+
+.donate-section {
+  margin-bottom: 80px;
+  padding: 32px 104px;
+}
+
+.donate-section h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0px;
+  padding-bottom: 24px;
+  text-align: center;
+  color: #0E0E0E;
+}
+
+.donate-section p {
+  font-size: 16px;
+  font-weight: 400;
+  margin: 0px;
+  text-align: center;
+  color: rgba(14, 14, 14, 0.5);
+  padding-bottom: 40px;
+}
+
+.donate-card {
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.donate-card-select {
+  background-color: #FFFFFF;
+  padding: 40px;
+  border-radius: 16px;
+  font-weight: 700;
+  font-size: 40px;
+  text-align: center;
+}
+
+.donate-card-selected {
+  background-color: #C6E4D6;
+}
+
+.donate-input {
+  padding: 20px 422px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  margin-top: 32px;
+  margin-bottom: 32px;
+}
+
+.donate-button {
+  display: flex;
+  margin: 0 auto;
+}
+
+.newsletter-section {
+  background-color: #C6E4D6;
+  border-radius: 16px;
+  padding: 48px 80px;
+  margin-bottom: 80px;
+  text-align: center;
+  padding: 80px 265px;
+}
+
+.newsletter-input {
+  max-width: 600px;
+  padding: 20px 400px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.subscribe_button {
+  padding: 17px 34px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #FFFFFF;
+  background-color: #006A50;
+  border: none;
+  border-radius: 8px;
+}
+
+/* footer styles */
+.footer_header {
+  text-align: center;
+  margin: 0 auto;
+  padding-bottom: 32px;
+  font-size: 32px;
+  font-weight: 700;
+  border-bottom: 1px solid rgba(14, 14, 14, 0.1);
+}
+
+.social_links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 23px;
+  padding-top: 32px;
+  padding-bottom: 50px;
+}
